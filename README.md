@@ -1,36 +1,51 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+SSRL Website Mockup
 
-## Getting Started
+This project is a front-end mockup for the Small Satellite Research Laboratory (SSRL) website redesign.
 
-First, run the development server:
+⸻
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Overview
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+This mockup includes two main pages:
+	•	Home Page
+	•	Redesigned landing experience with animated background
+	•	Overview of SSRL, CubeSat platform, and lab components
+	•	Interactive CubeSat breakdown section
+	•	Mission Page
+	•	Scroll-based storytelling layout
+	•	Individual mission sections (SPOC, MOCI, MEMESat-1, COSMO, LEARNSat)
+	•	Animated background and timeline-inspired navigation
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+⸻
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Purpose
 
-## Learn More
+This project was created as part of an interview mockup and design exploration.
 
-To learn more about Next.js, take a look at the following resources:
+It serves as:
+	•	A proof of concept for a potential SSRL website redesign
+	•	A demonstration of front-end development and UI/UX design
+	•	A foundation that can be further refined and integrated into the official SSRL site
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+⸻
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Tech Stack
+	•	Next.js (App Router)
+	•	React
+	•	TypeScript
+	•	CSS Modules
+	•	Canvas-based animations
 
-## Deploy on Vercel
+⸻
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Notes
+	•	This is a mockup, not the official SSRL website
+	•	Some content and visuals are adapted for demonstration purposes
+	•	Design and structure may continue to evolve
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+⸻
+
+Author
+
+Mia Liang
+Front-End Developer | University of Georgia
